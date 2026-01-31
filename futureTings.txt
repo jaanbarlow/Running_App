@@ -1,0 +1,8 @@
+- darker colors
+- zoom buttons
+- maybe user button
+- running tracker box
+    - remove lat and long
+    - time
+    - darker
+    - remove emoji????????????
